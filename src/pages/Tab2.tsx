@@ -1,5 +1,6 @@
+//Pagina para convertir divisas (quetzales a dolares y viceversa)
 import { IonContent, IonHeader, IonPage, IonTitle, IonToolbar } from '@ionic/react';
-import ExploreContainer from '../components/ExploreContainer';
+import ConvertContainer from '../components/ConvertContainer';
 import './Tab2.css';
 
 const Tab2: React.FC = () => {
@@ -7,19 +8,14 @@ const Tab2: React.FC = () => {
     <IonPage>
       <IonHeader>
         <IonToolbar>
-          <IonTitle>Tab 2</IonTitle>
+          <IonTitle>Convertidor de Divisas</IonTitle>
         </IonToolbar>
       </IonHeader>
       <IonContent fullscreen>
-        <IonHeader collapse="condense">
-          <IonToolbar>
-            <IonTitle size="large">Tab 2</IonTitle>
-          </IonToolbar>
-        </IonHeader>
-        <ExploreContainer name="Tab 2 page" />
+        <ConvertContainer />
       </IonContent>
     </IonPage>
   );
-};
+}
 
 export default Tab2;
